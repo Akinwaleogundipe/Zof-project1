@@ -1,6 +1,6 @@
 Name: Ogundipe Akinwale 
 Matric Number: 22CG031904
-Live URL: 
-GitHub Repository: 
+Live URL: https://zof-project1.onrender.com
+GitHub Repository: https://github.com/Akinwaleogundipe/Zof-project1
 
 
